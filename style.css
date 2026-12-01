@@ -12,3 +12,6 @@ html{scroll-padding-top:95px}.lm-wrap{width:min(calc(100% - 2rem),70rem);margin-
 
 @media(max-width:700px){#categories{max-height:none;overflow:visible}}
 .store-footer{background:#062b86;color:#fff;text-align:center;padding:28px 16px;line-height:1.6}.store-footer strong{font-size:1.1rem}.store-footer p{margin:6px 0}.store-footer a{color:#fff}.store-footer a:focus-visible{outline:2px solid white;outline-offset:3px}
+
+/* Limita a lista a 20 linhas; as demais rolam dentro do menu. */
+#categories{grid-auto-rows:60px;max-height:1257px;overflow-y:auto;overscroll-behavior:contain;scrollbar-gutter:stable}#categories button{height:60px;line-height:1.1;font-size:14px;overflow-wrap:anywhere}@media(max-width:700px){aside.open #categories{max-height:1257px;overflow-y:auto}}
